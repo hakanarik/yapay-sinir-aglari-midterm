@@ -1,0 +1,33 @@
+{
+  "phase": "Stage 4.2 — one-time independent test assessment",
+  "lock_commit": "fc0e70bbf41103fdc4f6ca1951d378f80f100d5d",
+  "source_commit": "07a0187ce4be4b1673241f15ace41d7403dedfd1",
+  "threshold": 0.5,
+  "primary_seed": 31435,
+  "bootstrap_seed": 31438,
+  "bootstrap_valid_repetitions": 2000,
+  "n_test": 824,
+  "positive_n": 90,
+  "models": [
+    "MLP seed 31435",
+    "MLP seed 31436",
+    "MLP seed 31437",
+    "Logistic Regression",
+    "DummyClassifier"
+  ],
+  "model_selection_after_test": false,
+  "statement": "Frozen predictions only; no model fitting, threshold tuning or hyperparameter selection",
+  "output_sha256": {
+    "results/test_metrics.csv": "9d686a1d99654507461d33c553af9d732b1bfc4fc80e3cee601ab7a434ec8e01",
+    "results/seed_stability_results.csv": "ea4085a95bd231733cf27ef5ab4be07a12c2bbaa58a20c14131ec1c5a7e9ebee",
+    "results/seed_stability_summary.csv": "c6080949c1d12cd86b2c093caf7e897dfde58546311dbdf78b960bf30b1d7f3d",
+    "results/bootstrap_confidence_intervals.csv": "4ea3c3910437618920c981a99a610f1a7db8bd2b25cbc41138c8d1099d2a9627",
+    "results/test_confusion_matrices.csv": "8547f5383bf144f4940feade47940899bf715d81cc20008c74799c1b9833daa4",
+    "results/test_error_analysis.csv": "892293b97d4387db5dbc6b521db76fd0f62bb54d21380477aad01278ec66908f",
+    "results/test_error_cases.csv": "c057d38793d4b8699e8ececac64da38933640e35828042972c7559e79432d01b",
+    "figures/test_confusion_matrices.png": "1ca4bd9a2edf660b82a0a68d2c30654f9c6bce24ddbd4b00ac685c332fd7f419",
+    "figures/test_roc_curves.png": "cf91a82f826c315516786892bab86e39f228f04146bac3dfa25afe3e3460df47",
+    "figures/test_precision_recall_curves.png": "91dcacd2c1c6fdf7f92880c563582957840b77f606baa601c695de80f3168e60",
+    "figures/test_seed_stability.png": "17e1450c3828d57c20924e834c753ac09f7e8616ee93c64f9156167fe0a3e57f"
+  }
+}

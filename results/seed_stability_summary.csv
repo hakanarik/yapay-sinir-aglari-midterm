@@ -1,0 +1,9 @@
+metric,mean,sample_sd,n_seeds,interpretation
+ap,0.33894809738992454,0.0079811815502503318,3,"Descriptive only: same test observations, not independent repeats"
+roc_auc,0.70979917246947222,0.0056034298651939443,3,"Descriptive only: same test observations, not independent repeats"
+accuracy,0.89239482200647258,0.00070066780241462615,3,"Descriptive only: same test observations, not independent repeats"
+precision,0.52722222222222215,0.012509255832441861,3,"Descriptive only: same test observations, not independent repeats"
+sensitivity,0.14444444444444443,0,3,"Descriptive only: same test observations, not independent repeats"
+specificity,0.98410535876475924,0.0007865807482147285,3,"Descriptive only: same test observations, not independent repeats"
+f1,0.22674802949402492,0.0011450119755095484,3,"Descriptive only: same test observations, not independent repeats"
+balanced_accuracy,0.56427490160460192,0.00039329037410739634,3,"Descriptive only: same test observations, not independent repeats"

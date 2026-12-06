@@ -1,0 +1,4 @@
+metric,point_estimate,ci_95_lower,ci_95_upper,bootstrap_valid_repetitions,bootstrap_attempts,bootstrap_seed,ci_method
+ap,0.33677362198597605,0.25069501359830998,0.44289774660452941,2000,2000,31438,paired nonparametric percentile bootstrap
+roc_auc,0.70355737208598235,0.63210028682241315,0.76688558375637939,2000,2000,31438,paired nonparametric percentile bootstrap
+f1,0.22608695652173913,0.12724880382775119,0.33044458973520752,2000,2000,31438,paired nonparametric percentile bootstrap

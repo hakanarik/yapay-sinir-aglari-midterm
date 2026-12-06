@@ -1,0 +1,6 @@
+model,tn,fp,fn,tp
+MLP seed 31435,722,12,77,13
+MLP seed 31436,723,11,77,13
+MLP seed 31437,722,12,77,13
+Logistic Regression,722,12,75,15
+DummyClassifier,734,0,90,0
