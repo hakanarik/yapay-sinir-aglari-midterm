@@ -1,0 +1,33 @@
+{
+  "protocol_sha": "94fe4bfce13fa8248346b8d9d40cb479fffe3233bae3c88a034e4c65fafa7205",
+  "results": [
+    {
+      "method": "DummyClassifier",
+      "candidate_id": "DummyClassifier",
+      "train_seconds": 0.0053989579901099205,
+      "warnings": "",
+      "ap": 0.1092896174863388,
+      "roc_auc": 0.5,
+      "accuracy": 0.8907103825136612,
+      "precision": 0.0,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5
+    },
+    {
+      "method": "LogisticRegression",
+      "candidate_id": "LogisticRegression",
+      "train_seconds": 0.00977933406829834,
+      "warnings": "",
+      "ap": 0.45354525854964683,
+      "roc_auc": 0.7799250170415815,
+      "accuracy": 0.9043715846994536,
+      "precision": 0.6530612244897959,
+      "sensitivity": 0.26666666666666666,
+      "specificity": 0.9826175869120655,
+      "f1": 0.378698224852071,
+      "balanced_accuracy": 0.624642126789366
+    }
+  ]
+}

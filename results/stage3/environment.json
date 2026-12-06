@@ -1,0 +1,8 @@
+{
+  "python": "3.14.6",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "torch": "2.15.0",
+  "pandas": "2.3.3",
+  "cpu_threads": 1,
+  "protocol_sha": "94fe4bfce13fa8248346b8d9d40cb479fffe3233bae3c88a034e4c65fafa7205"
+}

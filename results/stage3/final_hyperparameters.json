@@ -1,0 +1,28 @@
+{
+  "selected_method": "manual",
+  "selected_candidate": "M5",
+  "development_inner_cv_mean_ap": 0.44898191405480525,
+  "manual_best_mean_ap": 0.44898191405480525,
+  "random_best_mean_ap": 0.4423661752043409,
+  "candidate_config": {
+    "id": "M5",
+    "hidden_layers": [
+      64,
+      32
+    ],
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "momentum": 0.9,
+    "batch_size": 64,
+    "activation": "relu",
+    "dropout": 0.0,
+    "scaler": "StandardScaler",
+    "clip": false,
+    "scheduler": true
+  },
+  "threshold": 0.5,
+  "base_seed": 31426,
+  "protocol_sha": "94fe4bfce13fa8248346b8d9d40cb479fffe3233bae3c88a034e4c65fafa7205",
+  "note": "Stage 3 only; model and test predictions not generated. Test remains sealed."
+}
