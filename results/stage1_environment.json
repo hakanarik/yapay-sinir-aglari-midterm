@@ -1,0 +1,30 @@
+{
+  "python": "3.14.6",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "requests": "2.34.2",
+    "torch": "2.15.0",
+    "nbformat": "5.11.1"
+  },
+  "base_seed": 31426,
+  "seed_policy": {
+    "python": 31427,
+    "numpy": 31428,
+    "pytorch": 31429,
+    "split": 31430,
+    "outer_cv": 31431,
+    "inner_cv": 31432,
+    "random_search": 31433,
+    "early_stop": 31434,
+    "final_model_seeds": [
+      31435,
+      31436,
+      31437
+    ],
+    "bootstrap": 31438
+  }
+}

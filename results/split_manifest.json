@@ -1,0 +1,18 @@
+{
+  "source": "https://archive.ics.uci.edu/static/public/222/bank+marketing.zip",
+  "variant": "bank-additional.csv ONLY",
+  "rows": 4119,
+  "raw_csv_sha256": "7e59cf650004d65d1c9d6b08553bad2ee9a9ad70d594f536e3c584ee6ed5df50",
+  "split_csv_sha256": "e96c32fd64bec489493424352f9d286676b4dc320388b762c31d975209a9e4f1",
+  "split_seed": 31430,
+  "development_n": 3295,
+  "test_n": 824,
+  "duplicate_audit": {
+    "exact_duplicate_extra_rows": 0,
+    "exact_duplicate_group_rows": 0,
+    "same_feature_extra_rows": 0
+  },
+  "protocol": "Stratified 80/20; test is NOT used for EDA or model selection",
+  "python_version": "3.14.6",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+}

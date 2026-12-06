@@ -1,0 +1,10 @@
+feature,iqr_flag_count,iqr_flag_percent,rule
+age,32.0,0.97,"outside [Q1-1.5 IQR, Q3+1.5 IQR]; no deletion"
+campaign,200.0,6.07,"outside [Q1-1.5 IQR, Q3+1.5 IQR]; no deletion"
+pdays,,,EXCLUDED: pdays=999 is a semantic sentinel
+previous,473.0,14.36,"outside [Q1-1.5 IQR, Q3+1.5 IQR]; no deletion"
+emp.var.rate,0.0,0.0,"outside [Q1-1.5 IQR, Q3+1.5 IQR]; no deletion"
+cons.price.idx,0.0,0.0,"outside [Q1-1.5 IQR, Q3+1.5 IQR]; no deletion"
+cons.conf.idx,36.0,1.09,"outside [Q1-1.5 IQR, Q3+1.5 IQR]; no deletion"
+euribor3m,0.0,0.0,"outside [Q1-1.5 IQR, Q3+1.5 IQR]; no deletion"
+nr.employed,0.0,0.0,"outside [Q1-1.5 IQR, Q3+1.5 IQR]; no deletion"

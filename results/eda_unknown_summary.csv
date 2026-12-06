@@ -1,0 +1,11 @@
+feature,unknown_count,unknown_percent
+default,636,19.3
+education,131,3.98
+housing,88,2.67
+loan,88,2.67
+job,33,1.0
+marital,10,0.3
+contact,0,0.0
+month,0,0.0
+day_of_week,0,0.0
+poutcome,0,0.0

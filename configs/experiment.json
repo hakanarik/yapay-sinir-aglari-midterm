@@ -1,0 +1,128 @@
+{
+  "project": "Yapay Sinir Ağları — UCI Bank Marketing (küçük 4119 satırlı sürüm)",
+  "base_seed": 31426,
+  "seed_derivation": "base_seed + deterministic integer offset; frozen before experiments",
+  "seeds": {
+    "python": 31427,
+    "numpy": 31428,
+    "pytorch": 31429,
+    "split": 31430,
+    "outer_cv": 31431,
+    "inner_cv": 31432,
+    "random_search": 31433,
+    "early_stop": 31434,
+    "final_model_seeds": [
+      31435,
+      31436,
+      31437
+    ],
+    "bootstrap": 31438
+  },
+  "data": {
+    "required_file": "bank-additional.csv",
+    "expected_rows": 4119,
+    "expected_input_columns_before_duration_removal": 20,
+    "excluded_features": [
+      "duration"
+    ],
+    "target": "y",
+    "positive_class": "yes",
+    "test_size": 0.2,
+    "split_method": "stratified"
+  },
+  "protocol": {
+    "outer_folds": 3,
+    "inner_folds": 3,
+    "early_stop_fraction": 0.15,
+    "max_epochs": 150,
+    "primary_metric": "average_precision",
+    "classification_threshold": 0.5,
+    "manual_clipping": false,
+    "test_isolation": "no test EDA, preprocessing fit, or model selection",
+    "unknown_policy": "keep_as_category",
+    "automatic_clipping_options": [
+      false,
+      true
+    ]
+  },
+  "preprocessing": {
+    "numeric_missing_strategy": "median",
+    "categorical_missing_strategy_for_real_nan": "most_frequent",
+    "unknown_token": "unknown",
+    "unknown_handling": "keep_as_category",
+    "categorical_encoder": "OneHotEncoder",
+    "encoder_handle_unknown": "ignore",
+    "scaler_options": [
+      "StandardScaler",
+      "MinMaxScaler",
+      "RobustScaler"
+    ],
+    "manual_reference_scaler": "StandardScaler",
+    "fit_scope": "fit_subpartition_only",
+    "clipping": {
+      "manual_enabled": false,
+      "random_search_choices": [
+        false,
+        true
+      ],
+      "method": "quantile",
+      "lower_quantile": 0.01,
+      "upper_quantile": 0.99,
+      "exclude_columns": [
+        "pdays"
+      ],
+      "special_value_policy": "pdays=999 is a semantic code, never clip or delete it",
+      "threshold_fit_scope": "fit_subpartition_only"
+    }
+  },
+  "training": {
+    "model": "PyTorch MLP",
+    "single_logit_output": true,
+    "loss": "BCEWithLogitsLoss",
+    "maximum_epochs": 150,
+    "early_stopping": {
+      "enabled": true,
+      "patience": 15,
+      "restore_best_weights": true,
+      "monitor_fraction_of_inner_training": 0.15,
+      "monitor_stratified": true,
+      "monitor_metric": "BCE loss"
+    },
+    "scheduler": {
+      "name": "ReduceLROnPlateau",
+      "default_enabled": true,
+      "mode": "min",
+      "factor": 0.5,
+      "patience": 5,
+      "min_lr": 1e-05,
+      "exception": "M6 scheduler disabled"
+    },
+    "hyperparameter_selection_metric": "average_precision",
+    "classification_threshold": 0.5
+  },
+  "search": {
+    "manual_candidate_ids": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6"
+    ],
+    "random_candidate_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "random_optimizer_quota": {
+      "SGD+Momentum": 2,
+      "Adam": 2,
+      "AdamW": 2
+    },
+    "freeze_random_candidates_before_outer_cv": true,
+    "same_inner_outer_folds_across_searches": true
+  }
+}
