@@ -1,4 +1,4 @@
-# İlk aşama için Python 3.10+ önerilir. Tam sürümleri ilk gerçek çalışmada ayrıca kaydedin.
+# Tüm proje için uyumlu paket aralıkları (kesin çalıştırma sürümleri README ve docs/experiment_environment.md içinde).
 numpy>=1.26,<3
 pandas>=2.1,<3
 scikit-learn>=1.4,<2
@@ -7,5 +7,5 @@ requests>=2.31,<3
 nbformat>=5.9,<6
 jupyterlab>=4,<5
 pytest>=8,<10
-# Aşama 2-5 için (bu aşamada MLP eğitimi yapılmaz):
+# Nihai MLP modelleri PyTorch ile eğitilmiştir:
 torch>=2.2,<3
