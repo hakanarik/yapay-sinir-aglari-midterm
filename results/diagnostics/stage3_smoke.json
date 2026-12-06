@@ -1,0 +1,16 @@
+{
+  "WARNING": "DIAGNOSTIC ONLY. DO NOT REPORT AS NESTED CV.",
+  "development_subsample": 240,
+  "results": [
+    {
+      "candidate": "M1",
+      "train_epochs": 2,
+      "ap": 0.3367599448315911
+    },
+    {
+      "candidate": "R1",
+      "train_epochs": 2,
+      "ap": 0.21604756606144682
+    }
+  ]
+}

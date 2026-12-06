@@ -1,0 +1,42 @@
+{
+  "protocol": "Stage 3: 3 outer, 3 inner, 6 manual + 6 random candidates",
+  "base_seed": 31426,
+  "seeds": {
+    "python": 31427,
+    "numpy": 31428,
+    "pytorch": 31429,
+    "split": 31430,
+    "outer_cv": 31431,
+    "inner_cv": 31432,
+    "random_search": 31433,
+    "early_stop": 31434,
+    "final_model_seeds": [
+      31435,
+      31436,
+      31437
+    ],
+    "bootstrap": 31438
+  },
+  "outer_folds": 3,
+  "inner_folds": 3,
+  "max_epochs": 150,
+  "metric": "average_precision_score",
+  "test_policy": "Never use independent test labels or features in Stage 3",
+  "tie_policy": "Higher mean AP; ties by candidate ID; between searches Manual wins exact ties",
+  "input_sha256": {
+    "configs/experiment.json": "67db511e72e60cf8a10f603ceecd43b4c9b671658e07b9c7c0186584e4d3a322",
+    "configs/manual_candidates.json": "a1993dc1545ec8ef8f75366468c8b36c0e4521ae0dd2402e8d2f4bf5c3c421dd",
+    "configs/random_candidates.json": "6d8a773c327097e1a763c6a0748678a4a8c7bf2bd704c6e595eb12e211ef7c22",
+    "results/dataset_split.csv": "e96c32fd64bec489493424352f9d286676b4dc320388b762c31d975209a9e4f1",
+    "results/split_manifest.json": "fc868595c683d77af34355273117e7e02f24a6a99a6eac3394e233145c1e82ab",
+    "src/data.py": "ecba3fc8c6ee50f7a24a29133cab4d116d5f0b97d64d010ad982e83a57bc51db",
+    "src/preprocessing.py": "cc13dac0740fb8814960ed28c1c1b859186ce3c1cf9972776105a4a0bcb1eb09",
+    "src/mlp.py": "5e5d794d15d09a73ba30a6fae9509011a1cb99573cc290dcc14c5b0d0720a2a2",
+    "src/training.py": "aed58ab9c5b15786b4bf87148c541629793ecc1ccc9a89cb03227f77b0170141",
+    "src/metrics.py": "35e40e992e54eeb390bd3855b2bc3b5aa942a12ef9b188a48f2da9d976594533",
+    "src/reference_models.py": "39d07e7f3fd4f01eaa07a491c97863069b233376a0518b1254492b6092d2445c",
+    "src/search_space.py": "c526e00e5692724f5552532cc77830c3ed72814aa77613bb395ddcd48cff2e0d",
+    "src/nested_cv.py": "1f28adb5ab04909bfaf97e51877d04203892d749f2885280b9ebc95b1eabb21d",
+    "src/stage3_cli.py": "2e3bf85d1dd1c1d97aaeb84a756ada0e0616053510583386aeb7606cb0801532"
+  }
+}

@@ -1,0 +1,99 @@
+[
+  {
+    "id": "R1",
+    "hidden_layers": [
+      16
+    ],
+    "optimizer": "Adam",
+    "learning_rate": 0.0009682846330938679,
+    "weight_decay": 1e-05,
+    "momentum": 0.9,
+    "batch_size": 64,
+    "activation": "tanh",
+    "dropout": 0.0,
+    "scaler": "RobustScaler",
+    "clip": false,
+    "scheduler": true
+  },
+  {
+    "id": "R2",
+    "hidden_layers": [
+      64,
+      32
+    ],
+    "optimizer": "Adam",
+    "learning_rate": 0.00597409630862177,
+    "weight_decay": 0.0001,
+    "momentum": 0.9,
+    "batch_size": 128,
+    "activation": "tanh",
+    "dropout": 0.0,
+    "scaler": "StandardScaler",
+    "clip": false,
+    "scheduler": true
+  },
+  {
+    "id": "R3",
+    "hidden_layers": [
+      64
+    ],
+    "optimizer": "AdamW",
+    "learning_rate": 0.00039938007402716614,
+    "weight_decay": 0.0001,
+    "momentum": 0.9,
+    "batch_size": 128,
+    "activation": "tanh",
+    "dropout": 0.0,
+    "scaler": "RobustScaler",
+    "clip": true,
+    "scheduler": true
+  },
+  {
+    "id": "R4",
+    "hidden_layers": [
+      32
+    ],
+    "optimizer": "AdamW",
+    "learning_rate": 0.006940945929333583,
+    "weight_decay": 0.001,
+    "momentum": 0.9,
+    "batch_size": 64,
+    "activation": "tanh",
+    "dropout": 0.2,
+    "scaler": "StandardScaler",
+    "clip": false,
+    "scheduler": true
+  },
+  {
+    "id": "R5",
+    "hidden_layers": [
+      64
+    ],
+    "optimizer": "SGD+Momentum",
+    "learning_rate": 0.0060144139702568945,
+    "weight_decay": 1e-05,
+    "momentum": 0.9,
+    "batch_size": 64,
+    "activation": "relu",
+    "dropout": 0.2,
+    "scaler": "StandardScaler",
+    "clip": false,
+    "scheduler": true
+  },
+  {
+    "id": "R6",
+    "hidden_layers": [
+      16
+    ],
+    "optimizer": "SGD+Momentum",
+    "learning_rate": 0.0202191026465249,
+    "weight_decay": 0.0001,
+    "momentum": 0.9,
+    "batch_size": 32,
+    "activation": "relu",
+    "dropout": 0.2,
+    "scaler": "RobustScaler",
+    "clip": false,
+    "scheduler": true
+  }
+]
