@@ -1,0 +1,103 @@
+{
+  "phase": "Stage 4.1 — label-blind LOCK CANDIDATE, awaiting dedicated Git commit",
+  "source_git_commit": "07a0187ce4be4b1673241f15ace41d7403dedfd1",
+  "selected_candidate": "M5",
+  "threshold": 0.5,
+  "development_n": 3295,
+  "test_n": 824,
+  "primary_seed": 31435,
+  "seeds": [
+    {
+      "weight_seed": 31435,
+      "monitor_seed": 31434,
+      "data_order_seed": 31429,
+      "fit_n": 2800,
+      "monitor_n": 495,
+      "input_dim": 62,
+      "parameter_count": 6145,
+      "best_epoch": 3,
+      "stopped_epoch": 18,
+      "best_monitor_bce": 0.26564550399780273,
+      "restored_monitor_bce": 0.26564550399780273,
+      "stopped_early": true,
+      "train_seconds": 0.1909134170273319,
+      "warnings": [],
+      "model_state": "results/stage4/models/mlp_seed_31435_state.pt",
+      "preprocessor": "results/stage4/models/mlp_seed_31435_preprocessor.joblib",
+      "history": "results/stage4/mlp_seed_31435_history.csv"
+    },
+    {
+      "weight_seed": 31436,
+      "monitor_seed": 31434,
+      "data_order_seed": 31429,
+      "fit_n": 2800,
+      "monitor_n": 495,
+      "input_dim": 62,
+      "parameter_count": 6145,
+      "best_epoch": 3,
+      "stopped_epoch": 18,
+      "best_monitor_bce": 0.26702284812927246,
+      "restored_monitor_bce": 0.26702284812927246,
+      "stopped_early": true,
+      "train_seconds": 0.1811454159906134,
+      "warnings": [],
+      "model_state": "results/stage4/models/mlp_seed_31436_state.pt",
+      "preprocessor": "results/stage4/models/mlp_seed_31436_preprocessor.joblib",
+      "history": "results/stage4/mlp_seed_31436_history.csv"
+    },
+    {
+      "weight_seed": 31437,
+      "monitor_seed": 31434,
+      "data_order_seed": 31429,
+      "fit_n": 2800,
+      "monitor_n": 495,
+      "input_dim": 62,
+      "parameter_count": 6145,
+      "best_epoch": 3,
+      "stopped_epoch": 18,
+      "best_monitor_bce": 0.26529040932655334,
+      "restored_monitor_bce": 0.26529040932655334,
+      "stopped_early": true,
+      "train_seconds": 0.19124791689682752,
+      "warnings": [],
+      "model_state": "results/stage4/models/mlp_seed_31437_state.pt",
+      "preprocessor": "results/stage4/models/mlp_seed_31437_preprocessor.joblib",
+      "history": "results/stage4/mlp_seed_31437_history.csv"
+    }
+  ],
+  "reference_models": {
+    "logistic": {
+      "path": "results/stage4/models/logistic_pipeline.joblib",
+      "warnings": []
+    },
+    "dummy": {
+      "path": "results/stage4/models/dummy_pipeline.joblib",
+      "warnings": []
+    }
+  },
+  "environment": {
+    "python": "3.14.6",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "pandas": "2.3.3",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0",
+    "device": "cpu",
+    "cpu_threads": 1
+  },
+  "prediction_path": "results/test_predictions_locked.csv",
+  "file_sha256": {
+    "results/stage4/mlp_seed_31435_history.csv": "ca48146d074545ae8d433b47d22c93752949d32fdde37e80c7af2cce81815ed6",
+    "results/stage4/models/mlp_seed_31435_state.pt": "9ece8a5f263535b2dc58574d64a36c307beca9f962f709be836167074300c446",
+    "results/stage4/models/mlp_seed_31435_preprocessor.joblib": "1f4240bb6f852d06786b3be0ab61afb5fa5a08bf7b9ed51973e71e3eaaaa079e",
+    "results/stage4/mlp_seed_31436_history.csv": "ee8224c61e347bc65f4767cf3c530435298628a6530d286bcdb3d5e3286efdce",
+    "results/stage4/models/mlp_seed_31436_state.pt": "366191f860371886471739831d258cd43acca8500c44c44828c677a6987ece26",
+    "results/stage4/models/mlp_seed_31436_preprocessor.joblib": "1f4240bb6f852d06786b3be0ab61afb5fa5a08bf7b9ed51973e71e3eaaaa079e",
+    "results/stage4/mlp_seed_31437_history.csv": "31414ffbdc92f022c3c4e18330fe71a8e9fafc5d3bdfce77c81f66fa0399389b",
+    "results/stage4/models/mlp_seed_31437_state.pt": "3b74aa5a599896d65986d4fb8a946972adcd3faa37d99758d2f6c6371b8d00c3",
+    "results/stage4/models/mlp_seed_31437_preprocessor.joblib": "1f4240bb6f852d06786b3be0ab61afb5fa5a08bf7b9ed51973e71e3eaaaa079e",
+    "results/stage4/models/logistic_pipeline.joblib": "98c208a787bd41d25edd5b715bec8999703da70a02bf3a19157a68f15b41381b",
+    "results/stage4/models/dummy_pipeline.joblib": "92c552f10fdc9946d1145900682be5223017a7aa60f7357a97f87ae0cf770c38",
+    "results/test_predictions_locked.csv": "e634f06bf18abfae09bb43f4f80739869a55d64884e2d24a6f341ad314cfe7d0"
+  },
+  "test_label_policy": "No label access on test rows; no scoring, AP, ROC, F1 or thresholds optimized"
+}

@@ -1,0 +1,33 @@
+{
+  "phase": "Stage 4.1 — label-blind prediction lock",
+  "source_git_commit": "07a0187ce4be4b1673241f15ace41d7403dedfd1",
+  "base_seed": 31426,
+  "selected_candidate": "M5",
+  "weight_seeds": [
+    31435,
+    31436,
+    31437
+  ],
+  "monitor_seed": 31434,
+  "data_order_seed": 31429,
+  "threshold": 0.5,
+  "independent_test_labels": "NEVER ACCESSED / NO TEST METRICS",
+  "input_sha256": {
+    "configs/experiment.json": "67db511e72e60cf8a10f603ceecd43b4c9b671658e07b9c7c0186584e4d3a322",
+    "configs/manual_candidates.json": "a1993dc1545ec8ef8f75366468c8b36c0e4521ae0dd2402e8d2f4bf5c3c421dd",
+    "configs/random_candidates.json": "6d8a773c327097e1a763c6a0748678a4a8c7bf2bd704c6e595eb12e211ef7c22",
+    "results/dataset_split.csv": "e96c32fd64bec489493424352f9d286676b4dc320388b762c31d975209a9e4f1",
+    "results/split_manifest.json": "fc868595c683d77af34355273117e7e02f24a6a99a6eac3394e233145c1e82ab",
+    "results/stage3/protocol_lock.json": "bba6405b246c451af8b401ab80fc244f1148e449a202e8c879b6338c9d70377b",
+    "results/stage3/final_hyperparameters.json": "b050056e752ede7b1663494a6685d21a1727778710aba240a81821dfded6e4e0",
+    "src/final_models.py": "100681a350a24c8f9c33fc48c82eda986cda4845b763fdaea7aadf96cb95e894",
+    "src/stage4_cli.py": "9b0e5165ce6b1f79f0aafff4d14a6fab554f25f8fe8b6b8ca3b5633df7a811bb",
+    "src/training.py": "aed58ab9c5b15786b4bf87148c541629793ecc1ccc9a89cb03227f77b0170141",
+    "src/mlp.py": "5e5d794d15d09a73ba30a6fae9509011a1cb99573cc290dcc14c5b0d0720a2a2",
+    "src/preprocessing.py": "cc13dac0740fb8814960ed28c1c1b859186ce3c1cf9972776105a4a0bcb1eb09",
+    "src/reference_models.py": "39d07e7f3fd4f01eaa07a491c97863069b233376a0518b1254492b6092d2445c",
+    "src/data.py": "ecba3fc8c6ee50f7a24a29133cab4d116d5f0b97d64d010ad982e83a57bc51db",
+    "src/nested_cv.py": "1f28adb5ab04909bfaf97e51877d04203892d749f2885280b9ebc95b1eabb21d"
+  },
+  "raw_csv_sha256": "7e59cf650004d65d1c9d6b08553bad2ee9a9ad70d594f536e3c584ee6ed5df50"
+}
