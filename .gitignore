@@ -1,10 +1,24 @@
+# Python / Jupyter / local environments
+.venv/
+venv/
 __pycache__/
+*.py[cod]
 .pytest_cache/
 .ipynb_checkpoints/
-.venv/
+
+# Operating-system artifacts
 .DS_Store
-# Ham verinin çevrim içi kaynaktan getirilmesi; GitHub'a eklemeyin.
+__MACOSX/
+._*
+
+# UCI source dataset stays local (README documents official download)
 data/*.csv
-data/*.zip
-# Yerel Python/Colab ortam ve sırlar
+
+# Local exported archives
+*.zip
+
+# Local secrets and datasets
 .env
+.env.*
+!.env.example
+data/*.zip

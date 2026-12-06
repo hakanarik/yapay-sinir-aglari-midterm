@@ -1,0 +1,31 @@
+{
+  "warning": "DIAGNOSTIC ONLY. Not nested CV or test results.",
+  "base_seed": 31426,
+  "split_csv_sha256": "e96c32fd64bec489493424352f9d286676b4dc320388b762c31d975209a9e4f1",
+  "candidate": {
+    "id": "M1",
+    "hidden_layers": [
+      32
+    ],
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "momentum": 0.9,
+    "batch_size": 64,
+    "activation": "relu",
+    "dropout": 0.0,
+    "scaler": "StandardScaler",
+    "clip": false,
+    "scheduler": true
+  },
+  "epochs_cap": 12,
+  "fit_rows": 1866,
+  "monitor_rows": 330,
+  "trainable_parameters": 2049,
+  "best_epoch": 10,
+  "stopped_epoch": 12,
+  "torch_version": "2.15.0",
+  "sklearn_version": "1.9.1",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "device": "cpu"
+}

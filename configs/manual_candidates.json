@@ -1,0 +1,8 @@
+[
+  {"id":"M1","optimizer":"AdamW","hidden_layers":[32],"scaler":"StandardScaler","learning_rate":0.001,"weight_decay":0.0001,"batch_size":64,"activation":"relu","dropout":0.0,"clip":false,"scheduler":true},
+  {"id":"M2","optimizer":"Adam","hidden_layers":[32],"scaler":"StandardScaler","learning_rate":0.001,"weight_decay":0.0001,"batch_size":64,"activation":"relu","dropout":0.0,"clip":false,"scheduler":true},
+  {"id":"M3","optimizer":"SGD+Momentum","momentum":0.9,"hidden_layers":[32],"scaler":"StandardScaler","learning_rate":0.001,"weight_decay":0.0001,"batch_size":64,"activation":"relu","dropout":0.0,"clip":false,"scheduler":true},
+  {"id":"M4","optimizer":"AdamW","hidden_layers":[32],"scaler":"MinMaxScaler","learning_rate":0.001,"weight_decay":0.0001,"batch_size":64,"activation":"relu","dropout":0.0,"clip":false,"scheduler":true},
+  {"id":"M5","optimizer":"AdamW","hidden_layers":[64,32],"scaler":"StandardScaler","learning_rate":0.001,"weight_decay":0.0001,"batch_size":64,"activation":"relu","dropout":0.0,"clip":false,"scheduler":true},
+  {"id":"M6","optimizer":"AdamW","hidden_layers":[32],"scaler":"StandardScaler","learning_rate":0.001,"weight_decay":0.0001,"batch_size":64,"activation":"relu","dropout":0.0,"clip":false,"scheduler":false}
+]
